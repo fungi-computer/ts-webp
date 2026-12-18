@@ -1,6 +1,6 @@
 {
   "name": "@fungi.computer/ts-webp",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "author": "Levi <levi@technomancy.dev>",
   "description": "Fork of @stacksjs/ts-webp 0.1.6 with NodeNext-resolvable ESM imports and declarations",
   "type": "module",
@@ -30,7 +30,8 @@
     "role": "package",
     "operations": {
       "build": "required",
-      "typecheck": "required"
+      "typecheck": "required",
+      "stranger": "required"
     }
   }
 }
